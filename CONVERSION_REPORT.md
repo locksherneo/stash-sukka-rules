@@ -1,18 +1,18 @@
 # Sukka to Stash semantic conversion report
 
 - Source files: 70
-- Active source rules: 309121
-- Full conserved output rules: 308969
-- Optimized domain rules: 299646
+- Active source rules: 312055
+- Full conserved output rules: 311964
+- Optimized domain rules: 302641
 - Optimized ipcidr rules: 8689
 - Classical remainder rules: 634
-- Split source files: 25
+- Split source files: 39
 - Mixed no-resolve sources: 1
 - iOS Lite omitted rules: 183
-- MRS providers: 116
-- Reused identical MRS conversions: 59
-- MRS bytes: 6016678
-- Removed Sukka markers: 64
+- MRS providers: 160
+- Reused identical MRS conversions: 102
+- MRS bytes: 6077116
+- Removed Sukka markers: 2
 - Filtered iOS process rules: 88
-- Duplicates removed: 0
+- Duplicates removed: 1
 - Unaccounted rules: 0

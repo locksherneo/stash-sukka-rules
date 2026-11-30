@@ -76,6 +76,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/non_ip/cdn.txt
     interval: 86400
+  sukka-ios-non-ip-cloudmounter-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/non_ip/cloudmounter.txt
+    interval: 86400
   sukka-ios-non-ip-cloudmounter-classical:
     behavior: classical
     format: text
@@ -110,6 +115,11 @@ rule-providers:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/non_ip/domestic_cdn.txt
+    interval: 86400
+  sukka-ios-non-ip-download-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/non_ip/download.txt
     interval: 86400
   sukka-ios-non-ip-download-classical:
     behavior: classical
@@ -231,6 +241,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/non_ip/reject-no-drop.txt
     interval: 86400
+  sukka-ios-non-ip-reject-url-regex-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/non_ip/reject-url-regex.txt
+    interval: 86400
   sukka-ios-non-ip-reject-url-regex-classical:
     behavior: classical
     format: text
@@ -341,6 +356,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/non_ip/telegram.txt
     interval: 86400
+  sukka-ios-ip-ai-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/ai.txt
+    interval: 86400
   sukka-ios-ip-ai-ipcidr:
     behavior: ipcidr
     format: text
@@ -351,45 +371,90 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/ip/ai.txt
     interval: 86400
+  sukka-ios-ip-apple-services-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/apple_services.txt
+    interval: 86400
   sukka-ios-ip-apple-services-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/apple_services.txt
+    interval: 86400
+  sukka-ios-ip-cdn-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/cdn.txt
     interval: 86400
   sukka-ios-ip-cdn-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/cdn.txt
     interval: 86400
+  sukka-ios-ip-china-ip-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/china_ip.txt
+    interval: 86400
   sukka-ios-ip-china-ip-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/china_ip.txt
+    interval: 86400
+  sukka-ios-ip-china-ip-ipv6-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/china_ip_ipv6.txt
     interval: 86400
   sukka-ios-ip-china-ip-ipv6-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/china_ip_ipv6.txt
     interval: 86400
+  sukka-ios-ip-domestic-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/domestic.txt
+    interval: 86400
   sukka-ios-ip-domestic-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/domestic.txt
+    interval: 86400
+  sukka-ios-ip-download-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/download.txt
     interval: 86400
   sukka-ios-ip-download-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/download.txt
     interval: 86400
+  sukka-ios-ip-lan-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/lan.txt
+    interval: 86400
   sukka-ios-ip-lan-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/lan.txt
     interval: 86400
+  sukka-ios-ip-neteasemusic-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/neteasemusic.txt
+    interval: 86400
   sukka-ios-ip-neteasemusic-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/neteasemusic.txt
+    interval: 86400
+  sukka-ios-ip-reject-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/reject.txt
     interval: 86400
   sukka-ios-ip-reject-ipcidr-no-resolve:
     behavior: ipcidr
@@ -406,6 +471,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/ip/reject.txt
     interval: 86400
+  sukka-ios-ip-stream-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream.txt
+    interval: 86400
   sukka-ios-ip-stream-ipcidr:
     behavior: ipcidr
     format: text
@@ -416,15 +486,55 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_biliintl.txt
     interval: 86400
+  sukka-ios-ip-stream-eu-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_eu.txt
+    interval: 86400
+  sukka-ios-ip-stream-hk-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_hk.txt
+    interval: 86400
+  sukka-ios-ip-stream-jp-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_jp.txt
+    interval: 86400
+  sukka-ios-ip-stream-kr-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_kr.txt
+    interval: 86400
+  sukka-ios-ip-stream-tw-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_tw.txt
+    interval: 86400
+  sukka-ios-ip-stream-us-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_us.txt
+    interval: 86400
   sukka-ios-ip-telegram-ipcidr:
     behavior: ipcidr
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/ipcidr/ip/telegram.txt
     interval: 86400
+  sukka-ios-ip-telegram-asn-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/telegram_asn.txt
+    interval: 86400
   sukka-ios-ip-telegram-asn-classical:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/classical/ip/telegram_asn.txt
+    interval: 86400
+  sukka-ios-ip-teleproto-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/teleproto.txt
     interval: 86400
   sukka-ios-ip-teleproto-ipcidr:
     behavior: ipcidr

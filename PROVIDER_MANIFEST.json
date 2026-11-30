@@ -12,283 +12,283 @@
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-apple-cdn-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 159,
+      "rule_count": 160,
       "source": "domainset/apple_cdn.conf",
       "text_path": "domain/domainset/apple_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/apple_cdn.mrs",
       "name": "sukka-ios-domainset-apple-cdn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 159,
+      "rule_count": 160,
       "source": "domainset/apple_cdn.conf",
       "text_path": "ios/domain/domainset/apple_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/apple_cdn.mrs",
       "name": "sukka-lite-domainset-apple-cdn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 159,
+      "rule_count": 160,
       "source": "domainset/apple_cdn.conf",
       "text_path": "lite/domain/domainset/apple_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-cdn-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 4696,
+      "rule_count": 4697,
       "source": "domainset/cdn.conf",
       "text_path": "domain/domainset/cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/cdn.mrs",
       "name": "sukka-ios-domainset-cdn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 4696,
+      "rule_count": 4697,
       "source": "domainset/cdn.conf",
       "text_path": "ios/domain/domainset/cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/cdn.mrs",
       "name": "sukka-lite-domainset-cdn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 4696,
+      "rule_count": 4697,
       "source": "domainset/cdn.conf",
       "text_path": "lite/domain/domainset/cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-game-download-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 52,
+      "rule_count": 53,
       "source": "domainset/game-download.conf",
       "text_path": "domain/domainset/game-download.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/game-download.mrs",
       "name": "sukka-ios-domainset-game-download-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 52,
+      "rule_count": 53,
       "source": "domainset/game-download.conf",
       "text_path": "ios/domain/domainset/game-download.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/game-download.mrs",
       "name": "sukka-lite-domainset-game-download-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 52,
+      "rule_count": 53,
       "source": "domainset/game-download.conf",
       "text_path": "lite/domain/domainset/game-download.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-icloud-private-relay-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "domainset/icloud_private_relay.conf",
       "text_path": "domain/domainset/icloud_private_relay.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/icloud_private_relay.mrs",
       "name": "sukka-ios-domainset-icloud-private-relay-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "domainset/icloud_private_relay.conf",
       "text_path": "ios/domain/domainset/icloud_private_relay.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/icloud_private_relay.mrs",
       "name": "sukka-lite-domainset-icloud-private-relay-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "domainset/icloud_private_relay.conf",
       "text_path": "lite/domain/domainset/icloud_private_relay.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-reject-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 146362,
+      "rule_count": 149019,
       "source": "domainset/reject.conf",
       "text_path": "domain/domainset/reject.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/reject.mrs",
       "name": "sukka-ios-domainset-reject-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 146362,
+      "rule_count": 149019,
       "source": "domainset/reject.conf",
       "text_path": "ios/domain/domainset/reject.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/reject.mrs",
       "name": "sukka-lite-domainset-reject-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 146362,
+      "rule_count": 149019,
       "source": "domainset/reject.conf",
       "text_path": "lite/domain/domainset/reject.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 141508,
+      "rule_count": 141775,
       "source": "domainset/reject_phishing.conf",
       "text_path": "domain/domainset/reject_phishing.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/reject_phishing.mrs",
       "name": "sukka-ios-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 141508,
+      "rule_count": 141775,
       "source": "domainset/reject_phishing.conf",
       "text_path": "ios/domain/domainset/reject_phishing.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/reject_phishing.mrs",
       "name": "sukka-lite-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 141508,
+      "rule_count": 141775,
       "source": "domainset/reject_phishing.conf",
       "text_path": "lite/domain/domainset/reject_phishing.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-domainset-speedtest-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 3516,
+      "rule_count": 3517,
       "source": "domainset/speedtest.conf",
       "text_path": "domain/domainset/speedtest.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/domainset/speedtest.mrs",
       "name": "sukka-ios-domainset-speedtest-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 3516,
+      "rule_count": 3517,
       "source": "domainset/speedtest.conf",
       "text_path": "ios/domain/domainset/speedtest.txt"
     },
     {
       "behavior": "domain",
       "category": "domainset",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/domainset/speedtest.mrs",
       "name": "sukka-lite-domainset-speedtest-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 3516,
+      "rule_count": 3517,
       "source": "domainset/speedtest.conf",
       "text_path": "lite/domain/domainset/speedtest.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-ai-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 59,
+      "rule_count": 61,
       "source": "non_ip/ai.conf",
       "text_path": "classical/non_ip/ai.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/ai.mrs",
       "name": "sukka-ios-non-ip-ai-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 56,
+      "rule_count": 58,
       "source": "non_ip/ai.conf",
       "text_path": "ios/domain/non_ip/ai.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 57,
+      "first_source_index": 58,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-ai-classical",
       "no_resolve": null,
@@ -300,19 +300,19 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/ai.mrs",
       "name": "sukka-lite-non-ip-ai-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 56,
+      "rule_count": 58,
       "source": "non_ip/ai.conf",
       "text_path": "lite/domain/non_ip/ai.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 57,
+      "first_source_index": 58,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-ai-classical",
       "no_resolve": null,
@@ -324,96 +324,96 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-apple-cn-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 9,
+      "rule_count": 10,
       "source": "non_ip/apple_cn.conf",
       "text_path": "domain/non_ip/apple_cn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/apple_cn.mrs",
       "name": "sukka-ios-non-ip-apple-cn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 9,
+      "rule_count": 10,
       "source": "non_ip/apple_cn.conf",
       "text_path": "ios/domain/non_ip/apple_cn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/apple_cn.mrs",
       "name": "sukka-lite-non-ip-apple-cn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 9,
+      "rule_count": 10,
       "source": "non_ip/apple_cn.conf",
       "text_path": "lite/domain/non_ip/apple_cn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-apple-intelligence-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 5,
+      "rule_count": 6,
       "source": "non_ip/apple_intelligence.conf",
       "text_path": "domain/non_ip/apple_intelligence.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/apple_intelligence.mrs",
       "name": "sukka-ios-non-ip-apple-intelligence-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 5,
+      "rule_count": 6,
       "source": "non_ip/apple_intelligence.conf",
       "text_path": "ios/domain/non_ip/apple_intelligence.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/apple_intelligence.mrs",
       "name": "sukka-lite-non-ip-apple-intelligence-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 5,
+      "rule_count": 6,
       "source": "non_ip/apple_intelligence.conf",
       "text_path": "lite/domain/non_ip/apple_intelligence.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-apple-services-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 17,
+      "rule_count": 18,
       "source": "non_ip/apple_services.conf",
       "text_path": "classical/non_ip/apple_services.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/apple_services.mrs",
       "name": "sukka-ios-non-ip-apple-services-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 16,
+      "rule_count": 17,
       "source": "non_ip/apple_services.conf",
       "text_path": "ios/domain/non_ip/apple_services.txt"
     },
@@ -432,12 +432,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/apple_services.mrs",
       "name": "sukka-lite-non-ip-apple-services-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 16,
+      "rule_count": 17,
       "source": "non_ip/apple_services.conf",
       "text_path": "lite/domain/non_ip/apple_services.txt"
     },
@@ -456,24 +456,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-cdn-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 85,
+      "rule_count": 86,
       "source": "non_ip/cdn.conf",
       "text_path": "classical/non_ip/cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/cdn.mrs",
       "name": "sukka-ios-non-ip-cdn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 4,
+      "rule_count": 5,
       "source": "non_ip/cdn.conf",
       "text_path": "ios/domain/non_ip/cdn.txt"
     },
@@ -492,12 +492,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/cdn.mrs",
       "name": "sukka-lite-non-ip-cdn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 4,
+      "rule_count": 5,
       "source": "non_ip/cdn.conf",
       "text_path": "lite/domain/non_ip/cdn.txt"
     },
@@ -516,14 +516,26 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 2,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-cloudmounter-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 39,
+      "rule_count": 40,
       "source": "non_ip/cloudmounter.conf",
       "text_path": "classical/non_ip/cloudmounter.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/non_ip/cloudmounter.mrs",
+      "name": "sukka-ios-non-ip-cloudmounter-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "non_ip/cloudmounter.conf",
+      "text_path": "ios/domain/non_ip/cloudmounter.txt"
     },
     {
       "behavior": "classical",
@@ -536,6 +548,18 @@
       "rule_count": 39,
       "source": "non_ip/cloudmounter.conf",
       "text_path": "ios/classical/non_ip/cloudmounter.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/non_ip/cloudmounter.mrs",
+      "name": "sukka-lite-non-ip-cloudmounter-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "non_ip/cloudmounter.conf",
+      "text_path": "lite/domain/non_ip/cloudmounter.txt"
     },
     {
       "behavior": "classical",
@@ -552,24 +576,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-direct-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 183,
+      "rule_count": 184,
       "source": "non_ip/direct.conf",
       "text_path": "classical/non_ip/direct.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/direct.mrs",
       "name": "sukka-ios-non-ip-direct-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 173,
+      "rule_count": 174,
       "source": "non_ip/direct.conf",
       "text_path": "ios/domain/non_ip/direct.txt"
     },
@@ -588,12 +612,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/direct.mrs",
       "name": "sukka-lite-non-ip-direct-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 173,
+      "rule_count": 174,
       "source": "non_ip/direct.conf",
       "text_path": "lite/domain/non_ip/direct.txt"
     },
@@ -612,24 +636,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-domestic-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 875,
+      "rule_count": 876,
       "source": "non_ip/domestic.conf",
       "text_path": "classical/non_ip/domestic.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/domestic.mrs",
       "name": "sukka-ios-non-ip-domestic-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 871,
+      "rule_count": 872,
       "source": "non_ip/domestic.conf",
       "text_path": "ios/domain/non_ip/domestic.txt"
     },
@@ -648,12 +672,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/domestic.mrs",
       "name": "sukka-lite-non-ip-domestic-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 871,
+      "rule_count": 872,
       "source": "non_ip/domestic.conf",
       "text_path": "lite/domain/non_ip/domestic.txt"
     },
@@ -672,31 +696,31 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-domestic-cdn-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 21,
+      "rule_count": 33,
       "source": "non_ip/domestic_cdn.conf",
       "text_path": "domain/non_ip/domestic_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/domestic_cdn.mrs",
       "name": "sukka-ios-non-ip-domestic-cdn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 20,
+      "rule_count": 32,
       "source": "non_ip/domestic_cdn.conf",
       "text_path": "ios/domain/non_ip/domestic_cdn.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 21,
+      "first_source_index": 32,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-domestic-cdn-classical",
       "no_resolve": null,
@@ -708,19 +732,19 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/domestic_cdn.mrs",
       "name": "sukka-lite-non-ip-domestic-cdn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 20,
+      "rule_count": 32,
       "source": "non_ip/domestic_cdn.conf",
       "text_path": "lite/domain/non_ip/domestic_cdn.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 21,
+      "first_source_index": 32,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-domestic-cdn-classical",
       "no_resolve": null,
@@ -732,14 +756,26 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-download-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 10,
+      "rule_count": 11,
       "source": "non_ip/download.conf",
       "text_path": "classical/non_ip/download.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/non_ip/download.mrs",
+      "name": "sukka-ios-non-ip-download-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "non_ip/download.conf",
+      "text_path": "ios/domain/non_ip/download.txt"
     },
     {
       "behavior": "classical",
@@ -752,6 +788,18 @@
       "rule_count": 10,
       "source": "non_ip/download.conf",
       "text_path": "ios/classical/non_ip/download.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/non_ip/download.mrs",
+      "name": "sukka-lite-non-ip-download-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "non_ip/download.conf",
+      "text_path": "lite/domain/non_ip/download.txt"
     },
     {
       "behavior": "classical",
@@ -768,67 +816,67 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-gitlab-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/gitlab.conf",
       "text_path": "domain/non_ip/gitlab.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/gitlab.mrs",
       "name": "sukka-ios-non-ip-gitlab-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/gitlab.conf",
       "text_path": "ios/domain/non_ip/gitlab.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/gitlab.mrs",
       "name": "sukka-lite-non-ip-gitlab-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/gitlab.conf",
       "text_path": "lite/domain/non_ip/gitlab.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-global-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 1276,
+      "rule_count": 1278,
       "source": "non_ip/global.conf",
       "text_path": "classical/non_ip/global.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/global.mrs",
       "name": "sukka-ios-non-ip-global-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 1266,
+      "rule_count": 1268,
       "source": "non_ip/global.conf",
       "text_path": "ios/domain/non_ip/global.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1267,
+      "first_source_index": 1268,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-global-classical",
       "no_resolve": null,
@@ -840,19 +888,19 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/global.mrs",
       "name": "sukka-lite-non-ip-global-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 1266,
+      "rule_count": 1268,
       "source": "non_ip/global.conf",
       "text_path": "lite/domain/non_ip/global.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1267,
+      "first_source_index": 1268,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-global-classical",
       "no_resolve": null,
@@ -864,60 +912,60 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-lan-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 49,
+      "rule_count": 50,
       "source": "non_ip/lan.conf",
       "text_path": "domain/non_ip/lan.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/lan.mrs",
       "name": "sukka-ios-non-ip-lan-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 49,
+      "rule_count": 50,
       "source": "non_ip/lan.conf",
       "text_path": "ios/domain/non_ip/lan.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/lan.mrs",
       "name": "sukka-lite-non-ip-lan-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 49,
+      "rule_count": 50,
       "source": "non_ip/lan.conf",
       "text_path": "lite/domain/non_ip/lan.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-microsoft-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 83,
+      "rule_count": 84,
       "source": "non_ip/microsoft.conf",
       "text_path": "classical/non_ip/microsoft.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/microsoft.mrs",
       "name": "sukka-ios-non-ip-microsoft-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 80,
+      "rule_count": 81,
       "source": "non_ip/microsoft.conf",
       "text_path": "ios/domain/non_ip/microsoft.txt"
     },
@@ -936,12 +984,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/microsoft.mrs",
       "name": "sukka-lite-non-ip-microsoft-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 80,
+      "rule_count": 81,
       "source": "non_ip/microsoft.conf",
       "text_path": "lite/domain/non_ip/microsoft.txt"
     },
@@ -960,24 +1008,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-microsoft-cdn-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 52,
+      "rule_count": 53,
       "source": "non_ip/microsoft_cdn.conf",
       "text_path": "classical/non_ip/microsoft_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/microsoft_cdn.mrs",
       "name": "sukka-ios-non-ip-microsoft-cdn-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 50,
+      "rule_count": 51,
       "source": "non_ip/microsoft_cdn.conf",
       "text_path": "ios/domain/non_ip/microsoft_cdn.txt"
     },
@@ -996,180 +1044,180 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/microsoft_cdn.mrs",
       "name": "sukka-lite-non-ip-microsoft-cdn-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 50,
+      "rule_count": 51,
       "source": "non_ip/microsoft_cdn.conf",
       "text_path": "lite/domain/non_ip/microsoft_cdn.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-direct-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/my_direct.conf",
       "text_path": "domain/non_ip/my_direct.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_direct.mrs",
       "name": "sukka-ios-non-ip-my-direct-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/my_direct.conf",
       "text_path": "ios/domain/non_ip/my_direct.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_direct.mrs",
       "name": "sukka-lite-non-ip-my-direct-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 1,
+      "rule_count": 2,
       "source": "non_ip/my_direct.conf",
       "text_path": "lite/domain/non_ip/my_direct.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-git-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 7,
+      "rule_count": 8,
       "source": "non_ip/my_git.conf",
       "text_path": "domain/non_ip/my_git.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_git.mrs",
       "name": "sukka-ios-non-ip-my-git-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 7,
+      "rule_count": 8,
       "source": "non_ip/my_git.conf",
       "text_path": "ios/domain/non_ip/my_git.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_git.mrs",
       "name": "sukka-lite-non-ip-my-git-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 7,
+      "rule_count": 8,
       "source": "non_ip/my_git.conf",
       "text_path": "lite/domain/non_ip/my_git.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-plus-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 15,
+      "rule_count": 16,
       "source": "non_ip/my_plus.conf",
       "text_path": "domain/non_ip/my_plus.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_plus.mrs",
       "name": "sukka-ios-non-ip-my-plus-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 15,
+      "rule_count": 16,
       "source": "non_ip/my_plus.conf",
       "text_path": "ios/domain/non_ip/my_plus.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_plus.mrs",
       "name": "sukka-lite-non-ip-my-plus-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 15,
+      "rule_count": 16,
       "source": "non_ip/my_plus.conf",
       "text_path": "lite/domain/non_ip/my_plus.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-proxy-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 16,
+      "rule_count": 17,
       "source": "non_ip/my_proxy.conf",
       "text_path": "domain/non_ip/my_proxy.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_proxy.mrs",
       "name": "sukka-ios-non-ip-my-proxy-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 16,
+      "rule_count": 17,
       "source": "non_ip/my_proxy.conf",
       "text_path": "ios/domain/non_ip/my_proxy.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_proxy.mrs",
       "name": "sukka-lite-non-ip-my-proxy-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 16,
+      "rule_count": 17,
       "source": "non_ip/my_proxy.conf",
       "text_path": "lite/domain/non_ip/my_proxy.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-reject-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 50,
+      "rule_count": 51,
       "source": "non_ip/my_reject.conf",
       "text_path": "classical/non_ip/my_reject.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_reject.mrs",
       "name": "sukka-ios-non-ip-my-reject-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 44,
+      "rule_count": 45,
       "source": "non_ip/my_reject.conf",
       "text_path": "ios/domain/non_ip/my_reject.txt"
     },
@@ -1188,12 +1236,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_reject.mrs",
       "name": "sukka-lite-non-ip-my-reject-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 44,
+      "rule_count": 45,
       "source": "non_ip/my_reject.conf",
       "text_path": "lite/domain/non_ip/my_reject.txt"
     },
@@ -1212,24 +1260,24 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-tw-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 12,
+      "rule_count": 13,
       "source": "non_ip/my_tw.conf",
       "text_path": "domain/non_ip/my_tw.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_tw.mrs",
       "name": "sukka-ios-non-ip-my-tw-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 8,
+      "rule_count": 9,
       "source": "non_ip/my_tw.conf",
       "text_path": "ios/domain/non_ip/my_tw.txt"
     },
@@ -1248,12 +1296,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_tw.mrs",
       "name": "sukka-lite-non-ip-my-tw-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 8,
+      "rule_count": 9,
       "source": "non_ip/my_tw.conf",
       "text_path": "lite/domain/non_ip/my_tw.txt"
     },
@@ -1272,60 +1320,60 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-my-us-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "non_ip/my_us.conf",
       "text_path": "domain/non_ip/my_us.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/my_us.mrs",
       "name": "sukka-ios-non-ip-my-us-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "non_ip/my_us.conf",
       "text_path": "ios/domain/non_ip/my_us.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/my_us.mrs",
       "name": "sukka-lite-non-ip-my-us-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "non_ip/my_us.conf",
       "text_path": "lite/domain/non_ip/my_us.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-neteasemusic-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 4,
+      "rule_count": 5,
       "source": "non_ip/neteasemusic.conf",
       "text_path": "classical/non_ip/neteasemusic.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/neteasemusic.mrs",
       "name": "sukka-ios-non-ip-neteasemusic-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 2,
+      "rule_count": 3,
       "source": "non_ip/neteasemusic.conf",
       "text_path": "ios/domain/non_ip/neteasemusic.txt"
     },
@@ -1344,12 +1392,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/neteasemusic.mrs",
       "name": "sukka-lite-non-ip-neteasemusic-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 2,
+      "rule_count": 3,
       "source": "non_ip/neteasemusic.conf",
       "text_path": "lite/domain/non_ip/neteasemusic.txt"
     },
@@ -1368,7 +1416,7 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-reject-drop-domain",
       "no_resolve": null,
@@ -1380,7 +1428,7 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/reject-drop.mrs",
       "name": "sukka-ios-non-ip-reject-drop-domain",
       "no_resolve": null,
@@ -1392,7 +1440,7 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 31,
+      "first_source_index": 30,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-reject-drop-classical",
       "no_resolve": null,
@@ -1404,7 +1452,7 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/reject-drop.mrs",
       "name": "sukka-lite-non-ip-reject-drop-domain",
       "no_resolve": null,
@@ -1416,7 +1464,7 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 31,
+      "first_source_index": 30,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-reject-drop-classical",
       "no_resolve": null,
@@ -1428,24 +1476,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-reject-no-drop-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 45,
+      "rule_count": 46,
       "source": "non_ip/reject-no-drop.conf",
       "text_path": "classical/non_ip/reject-no-drop.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/reject-no-drop.mrs",
       "name": "sukka-ios-non-ip-reject-no-drop-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 35,
+      "rule_count": 36,
       "source": "non_ip/reject-no-drop.conf",
       "text_path": "ios/domain/non_ip/reject-no-drop.txt"
     },
@@ -1464,12 +1512,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/reject-no-drop.mrs",
       "name": "sukka-lite-non-ip-reject-no-drop-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 35,
+      "rule_count": 36,
       "source": "non_ip/reject-no-drop.conf",
       "text_path": "lite/domain/non_ip/reject-no-drop.txt"
     },
@@ -1488,14 +1536,26 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-reject-url-regex-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 176,
+      "rule_count": 177,
       "source": "non_ip/reject-url-regex.conf",
       "text_path": "classical/non_ip/reject-url-regex.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/non_ip/reject-url-regex.mrs",
+      "name": "sukka-ios-non-ip-reject-url-regex-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "non_ip/reject-url-regex.conf",
+      "text_path": "ios/domain/non_ip/reject-url-regex.txt"
     },
     {
       "behavior": "classical",
@@ -1510,9 +1570,21 @@
       "text_path": "ios/classical/non_ip/reject-url-regex.txt"
     },
     {
+      "behavior": "domain",
+      "category": "non_ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/non_ip/reject-url-regex.mrs",
+      "name": "sukka-lite-non-ip-reject-url-regex-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "non_ip/reject-url-regex.conf",
+      "text_path": "lite/domain/non_ip/reject-url-regex.txt"
+    },
+    {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-reject-classical",
       "no_resolve": null,
@@ -1524,7 +1596,7 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/reject.mrs",
       "name": "sukka-ios-non-ip-reject-domain",
       "no_resolve": null,
@@ -1536,7 +1608,7 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 161,
+      "first_source_index": 160,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-reject-classical",
       "no_resolve": null,
@@ -1548,7 +1620,7 @@
     {
       "behavior": "ipcidr",
       "category": "non_ip",
-      "first_source_index": 323,
+      "first_source_index": 322,
       "mrs_path": "mrs/ios/ipcidr/non_ip/reject.mrs",
       "name": "sukka-ios-non-ip-reject-ipcidr",
       "no_resolve": true,
@@ -1560,7 +1632,7 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/reject.mrs",
       "name": "sukka-lite-non-ip-reject-domain",
       "no_resolve": null,
@@ -1572,7 +1644,7 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 161,
+      "first_source_index": 160,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-reject-classical",
       "no_resolve": null,
@@ -1584,7 +1656,7 @@
     {
       "behavior": "ipcidr",
       "category": "non_ip",
-      "first_source_index": 323,
+      "first_source_index": 322,
       "mrs_path": "mrs/lite/ipcidr/non_ip/reject.mrs",
       "name": "sukka-lite-non-ip-reject-ipcidr",
       "no_resolve": true,
@@ -1596,24 +1668,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-sogouinput-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 11,
+      "rule_count": 12,
       "source": "non_ip/sogouinput.conf",
       "text_path": "classical/non_ip/sogouinput.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/sogouinput.mrs",
       "name": "sukka-ios-non-ip-sogouinput-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 9,
+      "rule_count": 10,
       "source": "non_ip/sogouinput.conf",
       "text_path": "ios/domain/non_ip/sogouinput.txt"
     },
@@ -1632,12 +1704,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/sogouinput.mrs",
       "name": "sukka-lite-non-ip-sogouinput-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 9,
+      "rule_count": 10,
       "source": "non_ip/sogouinput.conf",
       "text_path": "lite/domain/non_ip/sogouinput.txt"
     },
@@ -1656,24 +1728,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 321,
+      "rule_count": 322,
       "source": "non_ip/stream.conf",
       "text_path": "classical/non_ip/stream.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream.mrs",
       "name": "sukka-ios-non-ip-stream-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 258,
+      "rule_count": 259,
       "source": "non_ip/stream.conf",
       "text_path": "ios/domain/non_ip/stream.txt"
     },
@@ -1692,12 +1764,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream.mrs",
       "name": "sukka-lite-non-ip-stream-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 258,
+      "rule_count": 259,
       "source": "non_ip/stream.conf",
       "text_path": "lite/domain/non_ip/stream.txt"
     },
@@ -1752,24 +1824,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-eu-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 10,
+      "rule_count": 11,
       "source": "non_ip/stream_eu.conf",
       "text_path": "classical/non_ip/stream_eu.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_eu.mrs",
       "name": "sukka-ios-non-ip-stream-eu-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "non_ip/stream_eu.conf",
       "text_path": "ios/domain/non_ip/stream_eu.txt"
     },
@@ -1788,12 +1860,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_eu.mrs",
       "name": "sukka-lite-non-ip-stream-eu-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 6,
+      "rule_count": 7,
       "source": "non_ip/stream_eu.conf",
       "text_path": "lite/domain/non_ip/stream_eu.txt"
     },
@@ -1812,24 +1884,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-hk-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 31,
+      "rule_count": 32,
       "source": "non_ip/stream_hk.conf",
       "text_path": "classical/non_ip/stream_hk.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_hk.mrs",
       "name": "sukka-ios-non-ip-stream-hk-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 27,
+      "rule_count": 28,
       "source": "non_ip/stream_hk.conf",
       "text_path": "ios/domain/non_ip/stream_hk.txt"
     },
@@ -1848,12 +1920,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_hk.mrs",
       "name": "sukka-lite-non-ip-stream-hk-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 27,
+      "rule_count": 28,
       "source": "non_ip/stream_hk.conf",
       "text_path": "lite/domain/non_ip/stream_hk.txt"
     },
@@ -1872,24 +1944,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-jp-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 27,
+      "rule_count": 28,
       "source": "non_ip/stream_jp.conf",
       "text_path": "classical/non_ip/stream_jp.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_jp.mrs",
       "name": "sukka-ios-non-ip-stream-jp-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 25,
+      "rule_count": 26,
       "source": "non_ip/stream_jp.conf",
       "text_path": "ios/domain/non_ip/stream_jp.txt"
     },
@@ -1908,12 +1980,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_jp.mrs",
       "name": "sukka-lite-non-ip-stream-jp-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 25,
+      "rule_count": 26,
       "source": "non_ip/stream_jp.conf",
       "text_path": "lite/domain/non_ip/stream_jp.txt"
     },
@@ -1932,24 +2004,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-kr-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 3,
+      "rule_count": 4,
       "source": "non_ip/stream_kr.conf",
       "text_path": "classical/non_ip/stream_kr.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_kr.mrs",
       "name": "sukka-ios-non-ip-stream-kr-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 2,
+      "rule_count": 3,
       "source": "non_ip/stream_kr.conf",
       "text_path": "ios/domain/non_ip/stream_kr.txt"
     },
@@ -1968,12 +2040,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_kr.mrs",
       "name": "sukka-lite-non-ip-stream-kr-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 2,
+      "rule_count": 3,
       "source": "non_ip/stream_kr.conf",
       "text_path": "lite/domain/non_ip/stream_kr.txt"
     },
@@ -1992,24 +2064,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-tw-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 37,
+      "rule_count": 38,
       "source": "non_ip/stream_tw.conf",
       "text_path": "classical/non_ip/stream_tw.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_tw.mrs",
       "name": "sukka-ios-non-ip-stream-tw-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 33,
+      "rule_count": 34,
       "source": "non_ip/stream_tw.conf",
       "text_path": "ios/domain/non_ip/stream_tw.txt"
     },
@@ -2028,12 +2100,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_tw.mrs",
       "name": "sukka-lite-non-ip-stream-tw-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 33,
+      "rule_count": 34,
       "source": "non_ip/stream_tw.conf",
       "text_path": "lite/domain/non_ip/stream_tw.txt"
     },
@@ -2052,24 +2124,24 @@
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-stream-us-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 51,
+      "rule_count": 52,
       "source": "non_ip/stream_us.conf",
       "text_path": "classical/non_ip/stream_us.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/stream_us.mrs",
       "name": "sukka-ios-non-ip-stream-us-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 42,
+      "rule_count": 43,
       "source": "non_ip/stream_us.conf",
       "text_path": "ios/domain/non_ip/stream_us.txt"
     },
@@ -2088,12 +2160,12 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/stream_us.mrs",
       "name": "sukka-lite-non-ip-stream-us-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 42,
+      "rule_count": 43,
       "source": "non_ip/stream_us.conf",
       "text_path": "lite/domain/non_ip/stream_us.txt"
     },
@@ -2112,50 +2184,62 @@
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-non-ip-telegram-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 14,
+      "rule_count": 15,
       "source": "non_ip/telegram.conf",
       "text_path": "domain/non_ip/telegram.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/ios/domain/non_ip/telegram.mrs",
       "name": "sukka-ios-non-ip-telegram-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 14,
+      "rule_count": 15,
       "source": "non_ip/telegram.conf",
       "text_path": "ios/domain/non_ip/telegram.txt"
     },
     {
       "behavior": "domain",
       "category": "non_ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": "mrs/lite/domain/non_ip/telegram.mrs",
       "name": "sukka-lite-non-ip-telegram-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 14,
+      "rule_count": 15,
       "source": "non_ip/telegram.conf",
       "text_path": "lite/domain/non_ip/telegram.txt"
     },
     {
       "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-ip-ai-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 443,
+      "rule_count": 444,
       "source": "ip/ai.conf",
       "text_path": "classical/ip/ai.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/ai.mrs",
+      "name": "sukka-ios-ip-ai-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/ai.conf",
+      "text_path": "ios/domain/ip/ai.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2182,6 +2266,18 @@
       "text_path": "ios/classical/ip/ai.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/ai.mrs",
+      "name": "sukka-lite-ip-ai-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/ai.conf",
+      "text_path": "lite/domain/ip/ai.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2206,16 +2302,28 @@
       "text_path": "lite/classical/ip/ai.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-apple-services-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-apple-services-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 10,
+      "rule_count": 11,
       "source": "ip/apple_services.conf",
-      "text_path": "ipcidr/apple_services.txt"
+      "text_path": "classical/ip/apple_services.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/apple_services.mrs",
+      "name": "sukka-ios-ip-apple-services-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/apple_services.conf",
+      "text_path": "ios/domain/ip/apple_services.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2230,6 +2338,18 @@
       "text_path": "ios/ipcidr/ip/apple_services.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/apple_services.mrs",
+      "name": "sukka-lite-ip-apple-services-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/apple_services.conf",
+      "text_path": "lite/domain/ip/apple_services.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2242,16 +2362,28 @@
       "text_path": "lite/ipcidr/ip/apple_services.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-cdn-ipcidr",
-      "no_resolve": false,
+      "name": "sukka-legacy-ip-cdn-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 3,
+      "rule_count": 4,
       "source": "ip/cdn.conf",
-      "text_path": "ipcidr/cdn.txt"
+      "text_path": "classical/ip/cdn.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/cdn.mrs",
+      "name": "sukka-ios-ip-cdn-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/cdn.conf",
+      "text_path": "ios/domain/ip/cdn.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2266,6 +2398,18 @@
       "text_path": "ios/ipcidr/ip/cdn.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/cdn.mrs",
+      "name": "sukka-lite-ip-cdn-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/cdn.conf",
+      "text_path": "lite/domain/ip/cdn.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2278,16 +2422,28 @@
       "text_path": "lite/ipcidr/ip/cdn.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-china-ip-ipcidr",
-      "no_resolve": false,
+      "name": "sukka-legacy-ip-china-ip-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 3888,
+      "rule_count": 3889,
       "source": "ip/china_ip.conf",
-      "text_path": "ipcidr/china_ip.txt"
+      "text_path": "classical/ip/china_ip.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/china_ip.mrs",
+      "name": "sukka-ios-ip-china-ip-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/china_ip.conf",
+      "text_path": "ios/domain/ip/china_ip.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2302,6 +2458,18 @@
       "text_path": "ios/ipcidr/ip/china_ip.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/china_ip.mrs",
+      "name": "sukka-lite-ip-china-ip-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/china_ip.conf",
+      "text_path": "lite/domain/ip/china_ip.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2314,16 +2482,28 @@
       "text_path": "lite/ipcidr/ip/china_ip.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-china-ip-ipv6-ipcidr",
-      "no_resolve": false,
+      "name": "sukka-legacy-ip-china-ip-ipv6-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 3444,
+      "rule_count": 3445,
       "source": "ip/china_ip_ipv6.conf",
-      "text_path": "ipcidr/china_ip_ipv6.txt"
+      "text_path": "classical/ip/china_ip_ipv6.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/china_ip_ipv6.mrs",
+      "name": "sukka-ios-ip-china-ip-ipv6-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/china_ip_ipv6.conf",
+      "text_path": "ios/domain/ip/china_ip_ipv6.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2338,6 +2518,18 @@
       "text_path": "ios/ipcidr/ip/china_ip_ipv6.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/china_ip_ipv6.mrs",
+      "name": "sukka-lite-ip-china-ip-ipv6-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/china_ip_ipv6.conf",
+      "text_path": "lite/domain/ip/china_ip_ipv6.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2350,16 +2542,28 @@
       "text_path": "lite/ipcidr/ip/china_ip_ipv6.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-domestic-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-domestic-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 2,
+      "rule_count": 3,
       "source": "ip/domestic.conf",
-      "text_path": "ipcidr/domestic.txt"
+      "text_path": "classical/ip/domestic.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/domestic.mrs",
+      "name": "sukka-ios-ip-domestic-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/domestic.conf",
+      "text_path": "ios/domain/ip/domestic.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2374,6 +2578,18 @@
       "text_path": "ios/ipcidr/ip/domestic.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/domestic.mrs",
+      "name": "sukka-lite-ip-domestic-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/domestic.conf",
+      "text_path": "lite/domain/ip/domestic.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2386,16 +2602,28 @@
       "text_path": "lite/ipcidr/ip/domestic.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-download-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-download-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 11,
+      "rule_count": 12,
       "source": "ip/download.conf",
-      "text_path": "ipcidr/download.txt"
+      "text_path": "classical/ip/download.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/download.mrs",
+      "name": "sukka-ios-ip-download-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/download.conf",
+      "text_path": "ios/domain/ip/download.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2410,6 +2638,18 @@
       "text_path": "ios/ipcidr/ip/download.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/download.mrs",
+      "name": "sukka-lite-ip-download-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/download.conf",
+      "text_path": "lite/domain/ip/download.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2422,16 +2662,28 @@
       "text_path": "lite/ipcidr/ip/download.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-lan-ipcidr",
-      "no_resolve": false,
+      "name": "sukka-legacy-ip-lan-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 11,
+      "rule_count": 12,
       "source": "ip/lan.conf",
-      "text_path": "ipcidr/lan.txt"
+      "text_path": "classical/ip/lan.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/lan.mrs",
+      "name": "sukka-ios-ip-lan-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/lan.conf",
+      "text_path": "ios/domain/ip/lan.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2446,6 +2698,18 @@
       "text_path": "ios/ipcidr/ip/lan.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/lan.mrs",
+      "name": "sukka-lite-ip-lan-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/lan.conf",
+      "text_path": "lite/domain/ip/lan.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2458,16 +2722,28 @@
       "text_path": "lite/ipcidr/ip/lan.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-neteasemusic-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-neteasemusic-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 17,
+      "rule_count": 18,
       "source": "ip/neteasemusic.conf",
-      "text_path": "ipcidr/neteasemusic.txt"
+      "text_path": "classical/ip/neteasemusic.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/neteasemusic.mrs",
+      "name": "sukka-ios-ip-neteasemusic-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/neteasemusic.conf",
+      "text_path": "ios/domain/ip/neteasemusic.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2480,6 +2756,18 @@
       "rule_count": 17,
       "source": "ip/neteasemusic.conf",
       "text_path": "ios/ipcidr/ip/neteasemusic.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/neteasemusic.mrs",
+      "name": "sukka-lite-ip-neteasemusic-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/neteasemusic.conf",
+      "text_path": "lite/domain/ip/neteasemusic.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2496,14 +2784,26 @@
     {
       "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-ip-reject-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 777,
+      "rule_count": 778,
       "source": "ip/reject.conf",
       "text_path": "classical/ip/reject.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/reject.mrs",
+      "name": "sukka-ios-ip-reject-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/reject.conf",
+      "text_path": "ios/domain/ip/reject.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2542,6 +2842,18 @@
       "text_path": "ios/classical/ip/reject.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/reject.mrs",
+      "name": "sukka-lite-ip-reject-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/reject.conf",
+      "text_path": "lite/domain/ip/reject.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2578,16 +2890,28 @@
       "text_path": "lite/classical/ip/reject.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-stream-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-stream-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 19,
+      "rule_count": 20,
       "source": "ip/stream.conf",
-      "text_path": "ipcidr/stream.txt"
+      "text_path": "classical/ip/stream.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream.mrs",
+      "name": "sukka-ios-ip-stream-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream.conf",
+      "text_path": "ios/domain/ip/stream.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2600,6 +2924,18 @@
       "rule_count": 19,
       "source": "ip/stream.conf",
       "text_path": "ios/ipcidr/ip/stream.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream.mrs",
+      "name": "sukka-lite-ip-stream-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream.conf",
+      "text_path": "lite/domain/ip/stream.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2650,6 +2986,222 @@
       "text_path": "lite/domain/ip/stream_biliintl.txt"
     },
     {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-eu-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_eu.conf",
+      "text_path": "classical/ip/stream_eu.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_eu.mrs",
+      "name": "sukka-ios-ip-stream-eu-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_eu.conf",
+      "text_path": "ios/domain/ip/stream_eu.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_eu.mrs",
+      "name": "sukka-lite-ip-stream-eu-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_eu.conf",
+      "text_path": "lite/domain/ip/stream_eu.txt"
+    },
+    {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-hk-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_hk.conf",
+      "text_path": "classical/ip/stream_hk.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_hk.mrs",
+      "name": "sukka-ios-ip-stream-hk-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_hk.conf",
+      "text_path": "ios/domain/ip/stream_hk.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_hk.mrs",
+      "name": "sukka-lite-ip-stream-hk-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_hk.conf",
+      "text_path": "lite/domain/ip/stream_hk.txt"
+    },
+    {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-jp-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_jp.conf",
+      "text_path": "classical/ip/stream_jp.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_jp.mrs",
+      "name": "sukka-ios-ip-stream-jp-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_jp.conf",
+      "text_path": "ios/domain/ip/stream_jp.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_jp.mrs",
+      "name": "sukka-lite-ip-stream-jp-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_jp.conf",
+      "text_path": "lite/domain/ip/stream_jp.txt"
+    },
+    {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-kr-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_kr.conf",
+      "text_path": "classical/ip/stream_kr.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_kr.mrs",
+      "name": "sukka-ios-ip-stream-kr-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_kr.conf",
+      "text_path": "ios/domain/ip/stream_kr.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_kr.mrs",
+      "name": "sukka-lite-ip-stream-kr-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_kr.conf",
+      "text_path": "lite/domain/ip/stream_kr.txt"
+    },
+    {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-tw-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_tw.conf",
+      "text_path": "classical/ip/stream_tw.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_tw.mrs",
+      "name": "sukka-ios-ip-stream-tw-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_tw.conf",
+      "text_path": "ios/domain/ip/stream_tw.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_tw.mrs",
+      "name": "sukka-lite-ip-stream-tw-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_tw.conf",
+      "text_path": "lite/domain/ip/stream_tw.txt"
+    },
+    {
+      "behavior": "classical",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": null,
+      "name": "sukka-legacy-ip-stream-us-classical",
+      "no_resolve": null,
+      "profile": "legacy",
+      "rule_count": 1,
+      "source": "ip/stream_us.conf",
+      "text_path": "classical/ip/stream_us.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/stream_us.mrs",
+      "name": "sukka-ios-ip-stream-us-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/stream_us.conf",
+      "text_path": "ios/domain/ip/stream_us.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/stream_us.mrs",
+      "name": "sukka-lite-ip-stream-us-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/stream_us.conf",
+      "text_path": "lite/domain/ip/stream_us.txt"
+    },
+    {
       "behavior": "ipcidr",
       "category": "ip",
       "first_source_index": 1,
@@ -2688,14 +3240,26 @@
     {
       "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
       "name": "sukka-legacy-ip-telegram-asn-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 5,
+      "rule_count": 6,
       "source": "ip/telegram_asn.conf",
       "text_path": "classical/ip/telegram_asn.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/telegram_asn.mrs",
+      "name": "sukka-ios-ip-telegram-asn-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/telegram_asn.conf",
+      "text_path": "ios/domain/ip/telegram_asn.txt"
     },
     {
       "behavior": "classical",
@@ -2710,6 +3274,18 @@
       "text_path": "ios/classical/ip/telegram_asn.txt"
     },
     {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/telegram_asn.mrs",
+      "name": "sukka-lite-ip-telegram-asn-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/telegram_asn.conf",
+      "text_path": "lite/domain/ip/telegram_asn.txt"
+    },
+    {
       "behavior": "classical",
       "category": "ip",
       "first_source_index": 1,
@@ -2722,16 +3298,28 @@
       "text_path": "lite/classical/ip/telegram_asn.txt"
     },
     {
-      "behavior": "ipcidr",
+      "behavior": "classical",
       "category": "ip",
-      "first_source_index": 1,
+      "first_source_index": 0,
       "mrs_path": null,
-      "name": "sukka-legacy-ip-teleproto-ipcidr",
-      "no_resolve": true,
+      "name": "sukka-legacy-ip-teleproto-classical",
+      "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 14,
+      "rule_count": 15,
       "source": "ip/teleproto.conf",
-      "text_path": "ipcidr/teleproto.txt"
+      "text_path": "classical/ip/teleproto.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/ios/domain/ip/teleproto.mrs",
+      "name": "sukka-ios-ip-teleproto-domain",
+      "no_resolve": null,
+      "profile": "ios",
+      "rule_count": 1,
+      "source": "ip/teleproto.conf",
+      "text_path": "ios/domain/ip/teleproto.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2744,6 +3332,18 @@
       "rule_count": 14,
       "source": "ip/teleproto.conf",
       "text_path": "ios/ipcidr/ip/teleproto.txt"
+    },
+    {
+      "behavior": "domain",
+      "category": "ip",
+      "first_source_index": 0,
+      "mrs_path": "mrs/lite/domain/ip/teleproto.mrs",
+      "name": "sukka-lite-ip-teleproto-domain",
+      "no_resolve": null,
+      "profile": "lite",
+      "rule_count": 1,
+      "source": "ip/teleproto.conf",
+      "text_path": "lite/domain/ip/teleproto.txt"
     },
     {
       "behavior": "ipcidr",
@@ -2876,6 +3476,11 @@
     "ip/ai.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-ai-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-ai-ipcidr",
           "no_resolve": true
@@ -2887,6 +3492,11 @@
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-ai-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-ai-ipcidr",
@@ -2902,12 +3512,22 @@
     "ip/apple_services.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-apple-services-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-apple-services-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-apple-services-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-apple-services-ipcidr",
@@ -2918,12 +3538,22 @@
     "ip/cdn.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-cdn-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-cdn-ipcidr",
           "no_resolve": false
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-cdn-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-cdn-ipcidr",
@@ -2934,12 +3564,22 @@
     "ip/china_ip.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-china-ip-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-china-ip-ipcidr",
           "no_resolve": false
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-china-ip-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-china-ip-ipcidr",
@@ -2950,12 +3590,22 @@
     "ip/china_ip_ipv6.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-china-ip-ipv6-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-china-ip-ipv6-ipcidr",
           "no_resolve": false
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-china-ip-ipv6-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-china-ip-ipv6-ipcidr",
@@ -2966,12 +3616,22 @@
     "ip/domestic.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-domestic-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-domestic-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-domestic-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-domestic-ipcidr",
@@ -2982,12 +3642,22 @@
     "ip/download.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-download-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-download-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-download-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-download-ipcidr",
@@ -2998,12 +3668,22 @@
     "ip/lan.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-lan-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-lan-ipcidr",
           "no_resolve": false
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-lan-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-lan-ipcidr",
@@ -3014,12 +3694,22 @@
     "ip/neteasemusic.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-neteasemusic-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-neteasemusic-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-neteasemusic-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-neteasemusic-ipcidr",
@@ -3029,6 +3719,11 @@
     },
     "ip/reject.conf": {
       "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-reject-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-reject-ipcidr-no-resolve",
@@ -3046,6 +3741,11 @@
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-reject-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-reject-ipcidr-no-resolve",
@@ -3066,12 +3766,22 @@
     "ip/stream.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-stream-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-stream-ipcidr",
@@ -3096,28 +3806,100 @@
       ]
     },
     "ip/stream_eu.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-eu-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-eu-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/stream_hk.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-hk-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-hk-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/stream_jp.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-jp-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-jp-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/stream_kr.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-kr-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-kr-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/stream_tw.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-tw-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-tw-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/stream_us.conf": {
-      "ios": [],
-      "lite": []
+      "ios": [
+        {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-stream-us-domain",
+          "no_resolve": null
+        }
+      ],
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-stream-us-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "ip/telegram.conf": {
       "ios": [
@@ -3138,12 +3920,22 @@
     "ip/telegram_asn.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-telegram-asn-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "classical",
           "name": "sukka-ios-ip-telegram-asn-classical",
           "no_resolve": null
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-telegram-asn-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "classical",
           "name": "sukka-lite-ip-telegram-asn-classical",
@@ -3154,12 +3946,22 @@
     "ip/teleproto.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-ip-teleproto-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "ipcidr",
           "name": "sukka-ios-ip-teleproto-ipcidr",
           "no_resolve": true
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-ip-teleproto-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "ipcidr",
           "name": "sukka-lite-ip-teleproto-ipcidr",
@@ -3280,12 +4082,22 @@
     "non_ip/cloudmounter.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-non-ip-cloudmounter-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "classical",
           "name": "sukka-ios-non-ip-cloudmounter-classical",
           "no_resolve": null
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-non-ip-cloudmounter-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "classical",
           "name": "sukka-lite-non-ip-cloudmounter-classical",
@@ -3374,12 +4186,22 @@
     "non_ip/download.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-non-ip-download-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "classical",
           "name": "sukka-ios-non-ip-download-classical",
           "no_resolve": null
         }
       ],
       "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-non-ip-download-domain",
+          "no_resolve": null
+        },
         {
           "behavior": "classical",
           "name": "sukka-lite-non-ip-download-classical",
@@ -3705,12 +4527,23 @@
     "non_ip/reject-url-regex.conf": {
       "ios": [
         {
+          "behavior": "domain",
+          "name": "sukka-ios-non-ip-reject-url-regex-domain",
+          "no_resolve": null
+        },
+        {
           "behavior": "classical",
           "name": "sukka-ios-non-ip-reject-url-regex-classical",
           "no_resolve": null
         }
       ],
-      "lite": []
+      "lite": [
+        {
+          "behavior": "domain",
+          "name": "sukka-lite-non-ip-reject-url-regex-domain",
+          "no_resolve": null
+        }
+      ]
     },
     "non_ip/reject.conf": {
       "ios": [

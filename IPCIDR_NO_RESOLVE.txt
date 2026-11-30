@@ -1,7 +1,1 @@
-apple_services
-domestic
-download
-neteasemusic
-stream
 telegram
-teleproto

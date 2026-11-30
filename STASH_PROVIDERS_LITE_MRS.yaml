@@ -76,6 +76,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/non_ip/cdn.txt
     interval: 86400
+  sukka-lite-non-ip-cloudmounter-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/non_ip/cloudmounter.mrs
+    interval: 86400
   sukka-lite-non-ip-cloudmounter-classical:
     behavior: classical
     format: text
@@ -110,6 +115,11 @@ rule-providers:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/non_ip/domestic_cdn.txt
+    interval: 86400
+  sukka-lite-non-ip-download-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/non_ip/download.mrs
     interval: 86400
   sukka-lite-non-ip-download-classical:
     behavior: classical
@@ -226,6 +236,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/non_ip/reject-no-drop.txt
     interval: 86400
+  sukka-lite-non-ip-reject-url-regex-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/non_ip/reject-url-regex.mrs
+    interval: 86400
   sukka-lite-non-ip-reject-domain:
     behavior: domain
     format: mrs
@@ -331,6 +346,11 @@ rule-providers:
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/non_ip/telegram.mrs
     interval: 86400
+  sukka-lite-ip-ai-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/ai.mrs
+    interval: 86400
   sukka-lite-ip-ai-ipcidr:
     behavior: ipcidr
     format: mrs
@@ -341,45 +361,90 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/ip/ai.txt
     interval: 86400
+  sukka-lite-ip-apple-services-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/apple_services.mrs
+    interval: 86400
   sukka-lite-ip-apple-services-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/apple_services.mrs
+    interval: 86400
+  sukka-lite-ip-cdn-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/cdn.mrs
     interval: 86400
   sukka-lite-ip-cdn-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/cdn.mrs
     interval: 86400
+  sukka-lite-ip-china-ip-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/china_ip.mrs
+    interval: 86400
   sukka-lite-ip-china-ip-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/china_ip.mrs
+    interval: 86400
+  sukka-lite-ip-china-ip-ipv6-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/china_ip_ipv6.mrs
     interval: 86400
   sukka-lite-ip-china-ip-ipv6-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/china_ip_ipv6.mrs
     interval: 86400
+  sukka-lite-ip-domestic-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/domestic.mrs
+    interval: 86400
   sukka-lite-ip-domestic-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/domestic.mrs
+    interval: 86400
+  sukka-lite-ip-download-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/download.mrs
     interval: 86400
   sukka-lite-ip-download-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/download.mrs
     interval: 86400
+  sukka-lite-ip-lan-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/lan.mrs
+    interval: 86400
   sukka-lite-ip-lan-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/lan.mrs
     interval: 86400
+  sukka-lite-ip-neteasemusic-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/neteasemusic.mrs
+    interval: 86400
   sukka-lite-ip-neteasemusic-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/neteasemusic.mrs
+    interval: 86400
+  sukka-lite-ip-reject-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/reject.mrs
     interval: 86400
   sukka-lite-ip-reject-ipcidr-no-resolve:
     behavior: ipcidr
@@ -396,6 +461,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/ip/reject.txt
     interval: 86400
+  sukka-lite-ip-stream-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream.mrs
+    interval: 86400
   sukka-lite-ip-stream-ipcidr:
     behavior: ipcidr
     format: mrs
@@ -406,15 +476,55 @@ rule-providers:
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_biliintl.mrs
     interval: 86400
+  sukka-lite-ip-stream-eu-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_eu.mrs
+    interval: 86400
+  sukka-lite-ip-stream-hk-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_hk.mrs
+    interval: 86400
+  sukka-lite-ip-stream-jp-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_jp.mrs
+    interval: 86400
+  sukka-lite-ip-stream-kr-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_kr.mrs
+    interval: 86400
+  sukka-lite-ip-stream-tw-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_tw.mrs
+    interval: 86400
+  sukka-lite-ip-stream-us-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_us.mrs
+    interval: 86400
   sukka-lite-ip-telegram-ipcidr:
     behavior: ipcidr
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/ipcidr/ip/telegram.mrs
     interval: 86400
+  sukka-lite-ip-telegram-asn-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/telegram_asn.mrs
+    interval: 86400
   sukka-lite-ip-telegram-asn-classical:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/lite/classical/ip/telegram_asn.txt
+    interval: 86400
+  sukka-lite-ip-teleproto-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/teleproto.mrs
     interval: 86400
   sukka-lite-ip-teleproto-ipcidr:
     behavior: ipcidr
