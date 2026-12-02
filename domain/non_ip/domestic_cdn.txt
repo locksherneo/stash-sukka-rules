@@ -19,6 +19,7 @@ c.weixin.com
 www.weixin.com
 +.res.netease.com
 +.alipayobjects.com
++.cloud.tencent.com
 +.fp.ps.netease.com
 app.jianguoyun.com
 time.xtracloud.net
@@ -30,4 +31,5 @@ szilinklong.weixin.com
 szilinkshort.weixin.com
 +.tx-safety-video.acfun.cn
 +.ali-safety-video.acfun.cn
+mediastatic.tencent-cloud.com
 qhimgs?.com

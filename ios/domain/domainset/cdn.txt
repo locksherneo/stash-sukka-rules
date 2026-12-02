@@ -1927,6 +1927,7 @@ images2.vudu.com
 +.img-dpreview.com
 img.adspower.net
 img.badgesize.io
+img.cf.47news.jp
 img.connatix.com
 img.highporn.net
 img.informer.com
