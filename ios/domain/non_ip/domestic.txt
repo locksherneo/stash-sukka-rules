@@ -365,6 +365,7 @@ dot.pub
 +.fliggy.com
 +.futunn.com
 +.gdtimg.com
++.goproxy.cn
 +.guancha.cn
 +.hao123.com
 +.haosou.com
@@ -776,6 +777,7 @@ lv.queniujq.cn
 +.qyerstatic.com
 +.rednotecdn.com
 res.viayoo.com
++.shangri-la.com
 +.steamchina.com
 +.tianyancha.com
 +.toutiaoimg.com
@@ -869,4 +871,5 @@ gstore.val.manlaxy.com
 media.cdn.queniuqe.com
 cdnstatic.tencentcs.com
 +.kingsoft-office-service.com
+challenges.cloudflare-cn.com
 +.dl.delivery.mp.microsoft.com

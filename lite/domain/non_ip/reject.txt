@@ -62,7 +62,6 @@ doh.iqiyi.com
 +.net.mydays.de
 +.newzgames.com
 +.notifysrv.com
-+.p2ptun.qq.com
 +.thecodeil.com
 +.bright-sdk.com
 +.brightdata.com
@@ -71,7 +70,6 @@ dns2.q2cdn.com
 hdns.ksyun.com
 log.mmstat.com
 +.mynextphone.io
-tp2p.kg.qq.com
 +.wakuwaku.ne.jp
 +.advertising.com
 +.cnzz.mmstat.com
