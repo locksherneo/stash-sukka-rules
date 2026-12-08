@@ -506,6 +506,11 @@ rule-providers:
     format: mrs
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/stream_us.mrs
     interval: 86400
+  sukka-lite-ip-telegram-domain:
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/mrs/lite/domain/ip/telegram.mrs
+    interval: 86400
   sukka-lite-ip-telegram-ipcidr:
     behavior: ipcidr
     format: mrs

@@ -516,6 +516,11 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/stream_us.txt
     interval: 86400
+  sukka-ios-ip-telegram-domain:
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/locksherneo/stash-sukka-rules/main/ios/domain/ip/telegram.txt
+    interval: 86400
   sukka-ios-ip-telegram-ipcidr:
     behavior: ipcidr
     format: text
