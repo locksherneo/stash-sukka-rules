@@ -1,6 +1,5 @@
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 +.fox.com
-+.hulu.jp
 +.hulu.tv
 +.hulu.us
 +.sho.com
@@ -11,7 +10,6 @@ tubi.tv
 vudu.com
 +.dnitv.com
 +.foxdcg.com
-+.happyon.jp
 +.huluim.com
 tubitv.com
 +.uplynk.com
@@ -21,7 +19,6 @@ www.tubi.tv
 +.cbsivideo.com
 +.disco-api.com
 +.encoretvb.com
-+.hjholdings.jp
 +.peacocktv.com
 +.cbsaavideo.com
 +.hulustream.com

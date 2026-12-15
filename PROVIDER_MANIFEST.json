@@ -161,7 +161,7 @@
       "name": "sukka-legacy-domainset-reject-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 148799,
+      "rule_count": 151200,
       "source": "domainset/reject.conf",
       "text_path": "domain/domainset/reject.txt"
     },
@@ -173,7 +173,7 @@
       "name": "sukka-ios-domainset-reject-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 148799,
+      "rule_count": 151200,
       "source": "domainset/reject.conf",
       "text_path": "ios/domain/domainset/reject.txt"
     },
@@ -185,7 +185,7 @@
       "name": "sukka-lite-domainset-reject-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 148799,
+      "rule_count": 151200,
       "source": "domainset/reject.conf",
       "text_path": "lite/domain/domainset/reject.txt"
     },
@@ -197,7 +197,7 @@
       "name": "sukka-legacy-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 128198,
+      "rule_count": 128275,
       "source": "domainset/reject_phishing.conf",
       "text_path": "domain/domainset/reject_phishing.txt"
     },
@@ -209,7 +209,7 @@
       "name": "sukka-ios-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 128198,
+      "rule_count": 128275,
       "source": "domainset/reject_phishing.conf",
       "text_path": "ios/domain/domainset/reject_phishing.txt"
     },
@@ -221,7 +221,7 @@
       "name": "sukka-lite-domainset-reject-phishing-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 128198,
+      "rule_count": 128275,
       "source": "domainset/reject_phishing.conf",
       "text_path": "lite/domain/domainset/reject_phishing.txt"
     },
@@ -1733,7 +1733,7 @@
       "name": "sukka-legacy-non-ip-stream-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 322,
+      "rule_count": 325,
       "source": "non_ip/stream.conf",
       "text_path": "classical/non_ip/stream.txt"
     },
@@ -1745,14 +1745,14 @@
       "name": "sukka-ios-non-ip-stream-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 259,
+      "rule_count": 262,
       "source": "non_ip/stream.conf",
       "text_path": "ios/domain/non_ip/stream.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 259,
+      "first_source_index": 262,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-stream-classical",
       "no_resolve": null,
@@ -1769,14 +1769,14 @@
       "name": "sukka-lite-non-ip-stream-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 259,
+      "rule_count": 262,
       "source": "non_ip/stream.conf",
       "text_path": "lite/domain/non_ip/stream.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 259,
+      "first_source_index": 262,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-stream-classical",
       "no_resolve": null,
@@ -2129,7 +2129,7 @@
       "name": "sukka-legacy-non-ip-stream-us-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 52,
+      "rule_count": 49,
       "source": "non_ip/stream_us.conf",
       "text_path": "classical/non_ip/stream_us.txt"
     },
@@ -2141,14 +2141,14 @@
       "name": "sukka-ios-non-ip-stream-us-domain",
       "no_resolve": null,
       "profile": "ios",
-      "rule_count": 43,
+      "rule_count": 40,
       "source": "non_ip/stream_us.conf",
       "text_path": "ios/domain/non_ip/stream_us.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 43,
+      "first_source_index": 40,
       "mrs_path": null,
       "name": "sukka-ios-non-ip-stream-us-classical",
       "no_resolve": null,
@@ -2165,14 +2165,14 @@
       "name": "sukka-lite-non-ip-stream-us-domain",
       "no_resolve": null,
       "profile": "lite",
-      "rule_count": 43,
+      "rule_count": 40,
       "source": "non_ip/stream_us.conf",
       "text_path": "lite/domain/non_ip/stream_us.txt"
     },
     {
       "behavior": "classical",
       "category": "non_ip",
-      "first_source_index": 43,
+      "first_source_index": 40,
       "mrs_path": null,
       "name": "sukka-lite-non-ip-stream-us-classical",
       "no_resolve": null,
@@ -2489,7 +2489,7 @@
       "name": "sukka-legacy-ip-china-ip-ipv6-classical",
       "no_resolve": null,
       "profile": "legacy",
-      "rule_count": 1292,
+      "rule_count": 1583,
       "source": "ip/china_ip_ipv6.conf",
       "text_path": "classical/ip/china_ip_ipv6.txt"
     },
@@ -2513,7 +2513,7 @@
       "name": "sukka-ios-ip-china-ip-ipv6-ipcidr",
       "no_resolve": false,
       "profile": "ios",
-      "rule_count": 1291,
+      "rule_count": 1582,
       "source": "ip/china_ip_ipv6.conf",
       "text_path": "ios/ipcidr/ip/china_ip_ipv6.txt"
     },
@@ -2537,7 +2537,7 @@
       "name": "sukka-lite-ip-china-ip-ipv6-ipcidr",
       "no_resolve": false,
       "profile": "lite",
-      "rule_count": 1291,
+      "rule_count": 1582,
       "source": "ip/china_ip_ipv6.conf",
       "text_path": "lite/ipcidr/ip/china_ip_ipv6.txt"
     },
