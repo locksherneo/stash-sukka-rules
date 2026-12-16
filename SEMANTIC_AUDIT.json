@@ -9,18 +9,18 @@
       "duplicates_removed": 1,
       "ios_process_filtered": 0,
       "markers_removed": 1,
-      "output_rules": 288421,
+      "output_rules": 288288,
       "source_files": 10,
-      "source_rules": 653892
+      "source_rules": 654294
     },
     "ip": {
       "active_files": 21,
       "duplicates_removed": 0,
       "ios_process_filtered": 0,
       "markers_removed": 0,
-      "output_rules": 6916,
+      "output_rules": 6909,
       "source_files": 21,
-      "source_rules": 6916
+      "source_rules": 6909
     },
     "non_ip": {
       "active_files": 37,
@@ -28,9 +28,9 @@
       "duplicates_removed": 0,
       "ios_process_filtered": 88,
       "markers_removed": 0,
-      "output_rules": 4084,
+      "output_rules": 4085,
       "source_files": 39,
-      "source_rules": 4172
+      "source_rules": 4173
     }
   },
   "files": [
@@ -199,7 +199,7 @@
           "mrs_path": "mrs/ios/domain/domainset/reject.mrs",
           "name": "sukka-ios-domainset-reject-domain",
           "no_resolve": null,
-          "rule_count": 151408,
+          "rule_count": 151449,
           "text_path": "ios/domain/domainset/reject.txt"
         }
       ],
@@ -213,14 +213,14 @@
           "mrs_path": "mrs/lite/domain/domainset/reject.mrs",
           "name": "sukka-lite-domainset-reject-domain",
           "no_resolve": null,
-          "rule_count": 151408,
+          "rule_count": 151449,
           "text_path": "lite/domain/domainset/reject.txt"
         }
       ],
       "markers_removed": 0,
-      "output_rules": 151408,
+      "output_rules": 151449,
       "source": "domainset/reject.conf",
-      "source_rules": 151408,
+      "source_rules": 151449,
       "unaccounted_rules": 0
     },
     {
@@ -234,7 +234,7 @@
       "markers_removed": 0,
       "output_rules": 0,
       "source": "domainset/reject_extra.conf",
-      "source_rules": 363497,
+      "source_rules": 364032,
       "unaccounted_rules": 0
     },
     {
@@ -248,7 +248,7 @@
           "mrs_path": "mrs/ios/domain/domainset/reject_phishing.mrs",
           "name": "sukka-ios-domainset-reject-phishing-domain",
           "no_resolve": null,
-          "rule_count": 128522,
+          "rule_count": 128347,
           "text_path": "ios/domain/domainset/reject_phishing.txt"
         }
       ],
@@ -262,14 +262,14 @@
           "mrs_path": "mrs/lite/domain/domainset/reject_phishing.mrs",
           "name": "sukka-lite-domainset-reject-phishing-domain",
           "no_resolve": null,
-          "rule_count": 128522,
+          "rule_count": 128347,
           "text_path": "lite/domain/domainset/reject_phishing.txt"
         }
       ],
       "markers_removed": 0,
-      "output_rules": 128522,
+      "output_rules": 128347,
       "source": "domainset/reject_phishing.conf",
-      "source_rules": 128522,
+      "source_rules": 128347,
       "unaccounted_rules": 0
     },
     {
@@ -297,7 +297,7 @@
           "mrs_path": "mrs/ios/domain/domainset/speedtest.mrs",
           "name": "sukka-ios-domainset-speedtest-domain",
           "no_resolve": null,
-          "rule_count": 3567,
+          "rule_count": 3568,
           "text_path": "ios/domain/domainset/speedtest.txt"
         }
       ],
@@ -311,14 +311,14 @@
           "mrs_path": "mrs/lite/domain/domainset/speedtest.mrs",
           "name": "sukka-lite-domainset-speedtest-domain",
           "no_resolve": null,
-          "rule_count": 3567,
+          "rule_count": 3568,
           "text_path": "lite/domain/domainset/speedtest.txt"
         }
       ],
       "markers_removed": 1,
-      "output_rules": 3567,
+      "output_rules": 3568,
       "source": "domainset/speedtest.conf",
-      "source_rules": 3569,
+      "source_rules": 3570,
       "unaccounted_rules": 0
     },
     {
@@ -1369,7 +1369,7 @@
           "mrs_path": "mrs/ios/domain/non_ip/reject-drop.mrs",
           "name": "sukka-ios-non-ip-reject-drop-domain",
           "no_resolve": null,
-          "rule_count": 30,
+          "rule_count": 31,
           "text_path": "ios/domain/non_ip/reject-drop.txt"
         },
         {
@@ -1391,7 +1391,7 @@
           "mrs_path": "mrs/lite/domain/non_ip/reject-drop.mrs",
           "name": "sukka-lite-non-ip-reject-drop-domain",
           "no_resolve": null,
-          "rule_count": 30,
+          "rule_count": 31,
           "text_path": "lite/domain/non_ip/reject-drop.txt"
         },
         {
@@ -1404,9 +1404,9 @@
         }
       ],
       "markers_removed": 0,
-      "output_rules": 31,
+      "output_rules": 32,
       "source": "non_ip/reject-drop.conf",
-      "source_rules": 31,
+      "source_rules": 32,
       "unaccounted_rules": 0
     },
     {
@@ -2222,7 +2222,7 @@
           "mrs_path": "mrs/ios/ipcidr/ip/china_ip.mrs",
           "name": "sukka-ios-ip-china-ip-ipcidr",
           "no_resolve": false,
-          "rule_count": 3864,
+          "rule_count": 3855,
           "text_path": "ios/ipcidr/ip/china_ip.txt"
         }
       ],
@@ -2243,14 +2243,14 @@
           "mrs_path": "mrs/lite/ipcidr/ip/china_ip.mrs",
           "name": "sukka-lite-ip-china-ip-ipcidr",
           "no_resolve": false,
-          "rule_count": 3864,
+          "rule_count": 3855,
           "text_path": "lite/ipcidr/ip/china_ip.txt"
         }
       ],
       "markers_removed": 0,
-      "output_rules": 3865,
+      "output_rules": 3856,
       "source": "ip/china_ip.conf",
-      "source_rules": 3865,
+      "source_rules": 3856,
       "unaccounted_rules": 0
     },
     {
@@ -2272,7 +2272,7 @@
           "mrs_path": "mrs/ios/ipcidr/ip/china_ip_ipv6.mrs",
           "name": "sukka-ios-ip-china-ip-ipv6-ipcidr",
           "no_resolve": false,
-          "rule_count": 1291,
+          "rule_count": 1293,
           "text_path": "ios/ipcidr/ip/china_ip_ipv6.txt"
         }
       ],
@@ -2293,14 +2293,14 @@
           "mrs_path": "mrs/lite/ipcidr/ip/china_ip_ipv6.mrs",
           "name": "sukka-lite-ip-china-ip-ipv6-ipcidr",
           "no_resolve": false,
-          "rule_count": 1291,
+          "rule_count": 1293,
           "text_path": "lite/ipcidr/ip/china_ip_ipv6.txt"
         }
       ],
       "markers_removed": 0,
-      "output_rules": 1292,
+      "output_rules": 1294,
       "source": "ip/china_ip_ipv6.conf",
-      "source_rules": 1292,
+      "source_rules": 1294,
       "unaccounted_rules": 0
     },
     {
@@ -3032,46 +3032,46 @@
   ],
   "rule_types": {
     "AND": 41,
-    "DOMAIN": 8521,
+    "DOMAIN": 8523,
     "DOMAIN-KEYWORD": 218,
-    "DOMAIN-SUFFIX": 283333,
+    "DOMAIN-SUFFIX": 283199,
     "DOMAIN-WILDCARD": 99,
     "DST-PORT": 1,
     "IP-ASN": 21,
-    "IP-CIDR": 5605,
-    "IP-CIDR6": 1321,
+    "IP-CIDR": 5596,
+    "IP-CIDR6": 1323,
     "URL-REGEX": 183,
     "USER-AGENT": 78
   },
   "schema": "sukka-stash-semantic-audit/v1.5.1",
   "summary": {
     "active_files": 65,
-    "active_source_rules": 299511,
+    "active_source_rules": 299372,
     "alias_conversions": 1,
     "classical_providers": 28,
     "classical_rules": 641,
     "deprecated_files": 5,
-    "deprecated_source_rules": 365469,
+    "deprecated_source_rules": 366004,
     "domain_providers": 65,
-    "domain_rules": 291854,
+    "domain_rules": 291722,
     "duplicates_removed": 1,
     "ios_process_filtered": 88,
     "ipcidr_providers": 16,
-    "ipcidr_rules": 6926,
+    "ipcidr_rules": 6919,
     "legacy_providers": 65,
     "lite_omitted_rules": 183,
     "lite_providers": 107,
-    "lite_rules": 299238,
+    "lite_rules": 299099,
     "markers_removed": 1,
     "mixed_no_resolve_sources": 1,
-    "mrs_bytes": 5727450,
+    "mrs_bytes": 5738258,
     "mrs_cache_hits": 104,
     "mrs_providers": 162,
     "no_resolve_ipcidr_providers": 11,
     "output_providers": 109,
-    "output_rules": 299421,
+    "output_rules": 299282,
     "source_files": 70,
-    "source_rules_total": 664980,
+    "source_rules_total": 665376,
     "split_source_files": 40,
     "total_physical_providers": 281,
     "unaccounted_rules": 0
