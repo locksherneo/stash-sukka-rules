@@ -1,4 +1,4 @@
-USER-AGENT,com.kktv.ios.kktv*
+USER-AGENT,Anime*
 USER-AGENT,KKTV*
 USER-AGENT,LINE TV*
-USER-AGENT,Anime*
+USER-AGENT,com.kktv.ios.kktv*

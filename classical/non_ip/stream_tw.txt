@@ -1,4 +1,3 @@
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,kktv.me
 DOMAIN-SUFFIX,kk.stream
@@ -32,7 +31,7 @@ DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
-USER-AGENT,com.kktv.ios.kktv*
+USER-AGENT,Anime*
 USER-AGENT,KKTV*
 USER-AGENT,LINE TV*
-USER-AGENT,Anime*
+USER-AGENT,com.kktv.ios.kktv*

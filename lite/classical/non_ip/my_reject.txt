@@ -1,6 +1,6 @@
-DOMAIN-KEYWORD,bahoom
+DOMAIN-KEYWORD,-fin.meituan.com
 DOMAIN-KEYWORD,-flv.meituan.net
 DOMAIN-KEYWORD,-live.meituan.net
-DOMAIN-KEYWORD,-fin.meituan.com
+DOMAIN-KEYWORD,bahoom
 DST-PORT,7680
 AND,((DOMAIN-KEYWORD,genuine), (DOMAIN-KEYWORD,autodesk))
