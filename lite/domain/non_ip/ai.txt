@@ -50,6 +50,7 @@ aisandbox-pa.googleapis.com
 bridge.claudeusercontent.com
 server.self-serve.windsurf.com
 robinfrontend-pa.googleapis.com
+geminiweb-pa.clients6.google.com
 alkalicore-pa.clients6.google.com
 daily-cloudcode-pa.googleapis.com
 +.generativelanguage.googleapis.com

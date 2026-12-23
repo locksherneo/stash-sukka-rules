@@ -322,6 +322,8 @@ dot.pub
 +.123pan.com
 +.163yun.com
 +.360doc.com
++.71edge.com
++.71edge.net
 +.addlink.cn
 +.ali213.net
 +.aliapp.org
@@ -739,6 +741,7 @@ www.intel.cn
 +.wandoujia.com
 +.weathercn.com
 +.wmsjsteam.com
++.wxlivecdn.com
 +.xinhuanet.com
 +.yangkeduo.com
 +.youzanyun.com

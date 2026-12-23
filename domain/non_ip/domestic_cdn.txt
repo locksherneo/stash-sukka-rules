@@ -18,6 +18,7 @@ c.weixin.com
 +.360buyimg.com
 +.bilivideo.com
 +.music.126.net
++.npmmirror.com
 ntp.aliyun.com
 +.shangri-la.com
 www.weixin.com
@@ -37,7 +38,6 @@ time.xtracloud.net
 comet.jianguoyun.com
 longcloud.weixin.com
 shortcloud.weixin.com
-registry.npmmirror.com
 szilinklong.weixin.com
 szilinkshort.weixin.com
 +.tx-safety-video.acfun.cn
