@@ -16,6 +16,8 @@
 +.alicdn.com
 +.cmvideo.cn
 +.goproxy.cn
++.huazhu.com
++.hworld.com
 +.qhimgs.com
 +.qhres2.com
 +.sinaimg.cn
@@ -52,6 +54,7 @@ c.weixin.com
 +.wmsjsteam.com
 +.baishancdnx.cn
 +.hihonorcdn.com
++.hypergryph.com
 lv.queniujq.cn
 +.mesu.apple.com
 ntp.aliyun.com
@@ -72,6 +75,7 @@ ntp7.aliyun.com
 +.res.netease.com
 +.steam.ksyna.com
 +.swcdn.apple.com
+api.deepseek.com
 +.steam.clngaa.com
 +.swdist.apple.com
 +.alipayobjects.com
@@ -79,6 +83,7 @@ ntp7.aliyun.com
 +.dl.bscstorage.net
 +.fp.ps.netease.com
 +.pphimalayanrt.com
++.servicewechat.com
 app.jianguoyun.com
 +.appldnld.apple.com
 +.dl.pinyuncloud.com
